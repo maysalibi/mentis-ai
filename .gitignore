@@ -1,0 +1,90 @@
+
+# ============================================================
+# DART & FLUTTER
+# ============================================================
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Coverage and test results
+coverage/
+test-results/
+
+# ============================================================
+# IDE & EDITOR FILES
+# ============================================================
+*.iml
+.idea/
+.vscode/
+
+# ============================================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ============================================================
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# ============================================================
+# ANDROID
+# ============================================================
+android/.gradle/
+android/local.properties
+android/gradlew.bat.bak
+android/captures/
+
+# Android build outputs
+android/app/build/
+android/build/
+
+# Android generated/debug configurations
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Android signing credentials
+*.jks
+*.keystore
+key.properties
+
+# ============================================================
+# IOS (IF APPLICABLE)
+# ============================================================
+ios/Flutter/.last_build_id
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/.symlinks/
+
+# ============================================================
+# LOGS & TEMPORARY FILES
+# ============================================================
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*~
+
+# ============================================================
+# OPERATING SYSTEM FILES
+# ============================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# GENERATED FILES
+# ============================================================
+*.freezed.dart
+*.g.dart
